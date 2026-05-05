@@ -1,0 +1,361 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "name": "Avery Chen",
+      "email": "avery.chen@lambtoncollege.ca",
+      "role": "executive",
+      "department": "business-development"
+    },
+    {
+      "id": "user-002",
+      "name": "Maya Singh",
+      "email": "maya.singh@lambtoncollege.ca",
+      "role": "grants",
+      "department": "grants"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "opp-001",
+      "partnerName": "Bluewater Advanced Manufacturing",
+      "sector": "Clean manufacturing",
+      "stage": "Proposal",
+      "value": 185000,
+      "owner": "Avery Chen",
+      "aiFitScore": 88,
+      "nextAction": "Send applied research capability brief and budget assumptions.",
+      "updatedAt": "2026-05-04T14:00:00.000Z"
+    },
+    {
+      "id": "opp-002",
+      "partnerName": "Ottawa Health Analytics Network",
+      "sector": "Health AI",
+      "stage": "Qualified",
+      "value": 120000,
+      "owner": "Noah Patel",
+      "aiFitScore": 74,
+      "nextAction": "Confirm data governance expectations before proposal scope.",
+      "updatedAt": "2026-05-03T19:00:00.000Z"
+    },
+    {
+      "id": "opp-003",
+      "partnerName": "Sarnia Sustainability Hub",
+      "sector": "Energy transition",
+      "stage": "Active",
+      "value": 260000,
+      "owner": "Maya Singh",
+      "aiFitScore": 92,
+      "nextAction": "Prepare next quarter impact update for R&I leadership.",
+      "updatedAt": "2026-05-01T13:30:00.000Z"
+    }
+  ],
+  "partnerProfiles": [
+    {
+      "id": "profile-001",
+      "opportunityId": "opp-001",
+      "partnerName": "Bluewater Advanced Manufacturing",
+      "primaryContact": "Dana Morris, Director of Operations",
+      "relationshipOwner": "Avery Chen",
+      "lastTouchpoint": "2026-05-04",
+      "collaborationHistory": [
+        "Hosted 2025 applied research discovery session",
+        "Provided SME process data sample for feasibility review"
+      ],
+      "fundingMatches": [
+        "NSERC ARD",
+        "FedDev Ontario productivity stream"
+      ],
+      "notes": "Strong fit for AI-enabled process optimization. Needs a concise budget story before proposal review."
+    },
+    {
+      "id": "profile-002",
+      "opportunityId": "opp-002",
+      "partnerName": "Ottawa Health Analytics Network",
+      "primaryContact": "Priya Lawson, Data Governance Lead",
+      "relationshipOwner": "Noah Patel",
+      "lastTouchpoint": "2026-05-03",
+      "collaborationHistory": [
+        "Shared draft data-sharing expectations",
+        "Identified privacy review as a gating dependency"
+      ],
+      "fundingMatches": [
+        "Mitacs Accelerate",
+        "NSERC College and Community Innovation"
+      ],
+      "notes": "High strategic value, but project scope should stay narrow until governance and ethics pathway are confirmed."
+    },
+    {
+      "id": "profile-003",
+      "opportunityId": "opp-003",
+      "partnerName": "Sarnia Sustainability Hub",
+      "primaryContact": "Evan Brooks, Regional Innovation Manager",
+      "relationshipOwner": "Maya Singh",
+      "lastTouchpoint": "2026-05-01",
+      "collaborationHistory": [
+        "Active regional innovation capacity project",
+        "Scheduled October on-site stakeholder interviews in Sarnia"
+      ],
+      "fundingMatches": [
+        "FedDev Ontario",
+        "Clean Growth Program"
+      ],
+      "notes": "Use this partner as the executive demo example because it connects Ottawa and Sarnia project activity."
+    }
+  ],
+  "grantApplications": [
+    {
+      "id": "grant-001",
+      "title": "AI-Enabled Process Optimization for SMEs",
+      "sponsor": "NSERC ARD",
+      "deadline": "2026-06-15",
+      "requestedAmount": 275000,
+      "status": "Compliance Review",
+      "readiness": 68,
+      "complianceRisk": "medium",
+      "owner": "Maya Singh",
+      "blockers": [
+        "Partner support letter",
+        "Budget justification"
+      ]
+    },
+    {
+      "id": "grant-002",
+      "title": "Responsible AI Data Stewardship Lab",
+      "sponsor": "Mitacs",
+      "deadline": "2026-05-24",
+      "requestedAmount": 94000,
+      "status": "Drafting",
+      "readiness": 51,
+      "complianceRisk": "high",
+      "owner": "Avery Chen",
+      "blockers": [
+        "Research ethics workflow",
+        "Student hiring plan"
+      ]
+    },
+    {
+      "id": "grant-003",
+      "title": "Sarnia Regional Innovation Capacity",
+      "sponsor": "FedDev Ontario",
+      "deadline": "2026-07-02",
+      "requestedAmount": 410000,
+      "status": "Submitted",
+      "readiness": 96,
+      "complianceRisk": "low",
+      "owner": "Noah Patel",
+      "blockers": []
+    }
+  ],
+  "grantChecklistItems": [
+    {
+      "id": "check-001",
+      "grantId": "grant-001",
+      "category": "Documents",
+      "label": "Partner support letter attached",
+      "status": "missing",
+      "evidence": "Document center does not yet contain the signed support letter.",
+      "aiNote": "Ask partner contact for a signed PDF before compliance review."
+    },
+    {
+      "id": "check-002",
+      "grantId": "grant-001",
+      "category": "Budget",
+      "label": "Budget justification matches requested amount",
+      "status": "needs-review",
+      "evidence": "Budget narrative exists but equipment and staffing assumptions need review.",
+      "aiNote": "Compare the requested amount with partner contribution and student hiring assumptions."
+    },
+    {
+      "id": "check-003",
+      "grantId": "grant-002",
+      "category": "Compliance",
+      "label": "Research ethics pathway identified",
+      "status": "needs-review",
+      "evidence": "Human participant and privacy review path is not yet finalized.",
+      "aiNote": "Clarify data retention, participant consent, and privacy review scope."
+    },
+    {
+      "id": "check-004",
+      "grantId": "grant-002",
+      "category": "Responsible AI",
+      "label": "Responsible AI design notes completed",
+      "status": "needs-review",
+      "evidence": "Responsible AI risks are flagged but not yet signed off.",
+      "aiNote": "Document human oversight, transparency, and model-risk boundaries."
+    }
+  ],
+  "financeRecords": [
+    {
+      "id": "fin-001",
+      "project": "SME Optimization Pilot",
+      "costCenter": "R&I-2401",
+      "allocated": 185000,
+      "committed": 96000,
+      "spent": 74000,
+      "forecastVariance": -8200,
+      "status": "On Track"
+    },
+    {
+      "id": "fin-002",
+      "project": "Responsible AI Lab",
+      "costCenter": "R&I-2512",
+      "allocated": 94000,
+      "committed": 72000,
+      "spent": 58000,
+      "forecastVariance": 12400,
+      "status": "Watch"
+    },
+    {
+      "id": "fin-003",
+      "project": "Sarnia Innovation Capacity",
+      "costCenter": "R&I-2309",
+      "allocated": 410000,
+      "committed": 336000,
+      "spent": 328000,
+      "forecastVariance": 31500,
+      "status": "Action Required"
+    }
+  ],
+  "approvalRequests": [
+    {
+      "id": "approval-001",
+      "relatedType": "grant",
+      "relatedId": "grant-002",
+      "title": "Ethics and data governance approval",
+      "requestedBy": "Maya Singh",
+      "approver": "R&I Compliance Lead",
+      "status": "pending",
+      "risk": "high",
+      "dueDate": "2026-05-17",
+      "rationale": "Grant deadline is close and the ethics pathway is still marked as a blocker."
+    },
+    {
+      "id": "approval-002",
+      "relatedType": "finance",
+      "relatedId": "fin-003",
+      "title": "Budget variance escalation",
+      "requestedBy": "Noah Patel",
+      "approver": "Finance Manager",
+      "status": "pending",
+      "risk": "high",
+      "dueDate": "2026-05-12",
+      "rationale": "Forecast variance is above the escalation threshold for the Sarnia project."
+    },
+    {
+      "id": "approval-003",
+      "relatedType": "opportunity",
+      "relatedId": "opp-001",
+      "title": "Partner briefing packet approval",
+      "requestedBy": "Avery Chen",
+      "approver": "Business Development Lead",
+      "status": "approved",
+      "risk": "medium",
+      "dueDate": "2026-05-09",
+      "rationale": "Briefing packet is approved for partner follow-up."
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-001",
+      "relatedType": "grant",
+      "relatedId": "grant-001",
+      "name": "NSERC ARD partner support letter",
+      "documentType": "Support Letter",
+      "status": "missing",
+      "uploadedBy": "Maya Singh",
+      "updatedAt": "2026-05-04T12:00:00.000Z",
+      "aiSummary": "Required partner endorsement is not attached yet.",
+      "gaps": [
+        "Signed letter",
+        "Partner cash/in-kind commitment"
+      ]
+    },
+    {
+      "id": "doc-002",
+      "relatedType": "grant",
+      "relatedId": "grant-001",
+      "name": "Budget justification draft",
+      "documentType": "Budget",
+      "status": "needs-update",
+      "uploadedBy": "Avery Chen",
+      "updatedAt": "2026-05-03T17:30:00.000Z",
+      "aiSummary": "Budget draft exists but does not fully explain equipment and student staffing assumptions.",
+      "gaps": [
+        "Equipment rationale",
+        "Student hiring plan alignment"
+      ]
+    },
+    {
+      "id": "doc-003",
+      "relatedType": "grant",
+      "relatedId": "grant-002",
+      "name": "Responsible AI data stewardship proposal",
+      "documentType": "Proposal",
+      "status": "available",
+      "uploadedBy": "Noah Patel",
+      "updatedAt": "2026-05-02T15:45:00.000Z",
+      "aiSummary": "Proposal explains the lab concept and core deliverables.",
+      "gaps": []
+    },
+    {
+      "id": "doc-004",
+      "relatedType": "grant",
+      "relatedId": "grant-002",
+      "name": "Ethics pathway memo",
+      "documentType": "Ethics",
+      "status": "needs-update",
+      "uploadedBy": "Maya Singh",
+      "updatedAt": "2026-05-02T19:00:00.000Z",
+      "aiSummary": "Memo identifies privacy risk but needs a clear review route.",
+      "gaps": [
+        "Privacy review owner",
+        "Data retention period"
+      ]
+    },
+    {
+      "id": "doc-005",
+      "relatedType": "finance",
+      "relatedId": "fin-003",
+      "name": "Sarnia variance review",
+      "documentType": "Report",
+      "status": "needs-update",
+      "uploadedBy": "Finance Manager",
+      "updatedAt": "2026-05-05T09:30:00.000Z",
+      "aiSummary": "Variance report requires a milestone-level explanation before leadership review.",
+      "gaps": [
+        "Updated vendor quote",
+        "Reforecasted travel costs"
+      ]
+    }
+  ],
+  "automationTasks": [
+    {
+      "id": "task-001",
+      "title": "Create partner briefing packet",
+      "department": "business-development",
+      "priority": "medium",
+      "status": "in-progress",
+      "recommendation": "Combine sector fit, prior collaborations, and next-action notes into a one-page brief.",
+      "createdAt": "2026-05-04T15:00:00.000Z"
+    },
+    {
+      "id": "task-002",
+      "title": "Run grant compliance checklist",
+      "department": "grants",
+      "priority": "high",
+      "status": "in-progress",
+      "recommendation": "Flag missing support letters, ethics path, budget narrative, and student hiring plan.",
+      "createdAt": "2026-05-04T18:00:00.000Z"
+    },
+    {
+      "id": "task-003",
+      "title": "Review budget variance forecast",
+      "department": "finance",
+      "priority": "high",
+      "status": "queued",
+      "recommendation": "Escalate cost centers with forecast variance above $25,000 to finance review.",
+      "createdAt": "2026-05-05T10:00:00.000Z"
+    }
+  ]
+}
